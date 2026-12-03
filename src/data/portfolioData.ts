@@ -987,6 +987,15 @@ export const CERTIFICATES: CertificateItem[] = [
     isPdf: false,
   },
   {
+    id: "cert-dicoding-microsoft",
+    title: "Microsoft Elevate Training Center",
+    issuer: "Microsoft & Dicoding",
+    issuerCategory: "Dicoding",
+    category: "Cloud & DevOps",
+    filePath: "/sertifikat-pelatihan/Dicoding Microsoft Elevate Training Center.pdf",
+    isPdf: true,
+  },
+  {
     id: "cert-digitalent-aws-dex",
     title: "Cloud Essentials CA - DEX - AWS Nasional",
     issuer: "Kominfo Digitalent & AWS",
@@ -1002,15 +1011,6 @@ export const CERTIFICATES: CertificateItem[] = [
     issuerCategory: "AWS",
     category: "Cloud & DevOps",
     filePath: "/sertifikat-pelatihan/Dicoding Spec-Driven AWS.pdf",
-    isPdf: true,
-  },
-  {
-    id: "cert-dicoding-microsoft",
-    title: "Microsoft Elevate Training Center",
-    issuer: "Microsoft & Dicoding",
-    issuerCategory: "Dicoding",
-    category: "Cloud & DevOps",
-    filePath: "/sertifikat-pelatihan/Dicoding Microsoft Elevate Training Center.pdf",
     isPdf: true,
   },
   {
@@ -1144,6 +1144,15 @@ export const CERTIFICATES: CertificateItem[] = [
     isPdf: true,
   },
   {
+    id: "cert-digitalent-project-management",
+    title: "Fundamental Project Management - DEX - Google Nasional",
+    issuer: "Kominfo Digitalent & Google",
+    issuerCategory: "Kominfo",
+    category: "Web & Programming",
+    filePath: "/sertifikat-pelatihan/Digitalent Fundamental Project Management - DEX - Google - Nasional.pdf",
+    isPdf: true,
+  },
+  {
     id: "cert-dicoding-python",
     title: "Memulai Pemrograman Dengan Python",
     issuer: "Dicoding Indonesia",
@@ -1186,6 +1195,15 @@ export const CERTIFICATES: CertificateItem[] = [
     issuerCategory: "Lainnya",
     category: "Web & Programming",
     filePath: "/sertifikat-pelatihan/Indonesia WEB3 Hackathon.pdf",
+    isPdf: true,
+  },
+  {
+    id: "cert-web3-hackathon-project",
+    title: "Indonesia Web3 Hackathon 2026: Project Submission",
+    issuer: "Indonesia Web3 Association",
+    issuerCategory: "Lainnya",
+    category: "Web & Programming",
+    filePath: "/sertifikat-pelatihan/Indonesia Web3 Hackathon Project.pdf",
     isPdf: true,
   },
   {

@@ -140,6 +140,17 @@ export const CERTIFICATES_DATA: CertificateItem[] = [
     documentUrl: "/sertifikat-pelatihan/Indonesia WEB3 Hackathon.pdf",
     skills: ["Blockchain Architecture", "Smart Contracts", "DApp Prototyping"],
   },
+  {
+    id: "indonesia-web3-hackathon-project",
+    title: "Indonesia Web3 Hackathon 2026: Project Submission",
+    issuer: "Web3 Indonesia",
+    category: "AI & Web3",
+    group: "web3",
+    groupLabel: "Web3 Hackathon",
+    image: "/sertifikat-pelatihan/thumbnails/Indonesia Web3 Hackathon Project.png",
+    documentUrl: "/sertifikat-pelatihan/Indonesia Web3 Hackathon Project.pdf",
+    skills: ["AI & Web3 Integration", "Hackathon Project", "Product Prototyping"],
+  },
 
   // 4. BKPM UIUX
   {
@@ -176,6 +187,19 @@ export const CERTIFICATES_DATA: CertificateItem[] = [
     image: "/sertifikat-pelatihan/thumbnails/AWS AI Academy.png",
     documentUrl: "/sertifikat-pelatihan/AWS AI Academy.png",
     skills: ["AWS AI Services", "Machine Learning Pipeline", "Cloud AI Integration"],
+  },
+  {
+    id: "dicoding-microsoft-elevate",
+    title: "Dicoding: Microsoft Elevate Training Center",
+    issuer: "Dicoding x Microsoft",
+    category: "Enterprise Tech",
+    group: "dicoding",
+    groupLabel: "Dicoding",
+    image:
+      "/sertifikat-pelatihan/thumbnails/Dicoding Microsoft Elevate Training Center.png",
+    documentUrl:
+      "/sertifikat-pelatihan/Dicoding Microsoft Elevate Training Center.pdf",
+    skills: ["Azure Basics", "Cloud Security", "Enterprise Modern Work"],
   },
 
   // 6. ASEAN AHEAD
@@ -306,19 +330,6 @@ export const CERTIFICATES_DATA: CertificateItem[] = [
     documentUrl: "/sertifikat-pelatihan/Dicoding Data Science.pdf",
     skills: ["Pandas & NumPy", "Exploratory Data Analysis", "Data Cleaning"],
   },
-  {
-    id: "dicoding-microsoft-elevate",
-    title: "Dicoding: Microsoft Elevate Training Center",
-    issuer: "Dicoding x Microsoft",
-    category: "Enterprise Tech",
-    group: "dicoding",
-    groupLabel: "Dicoding",
-    image:
-      "/sertifikat-pelatihan/thumbnails/Dicoding Microsoft Elevate Training Center.png",
-    documentUrl:
-      "/sertifikat-pelatihan/Dicoding Microsoft Elevate Training Center.pdf",
-    skills: ["Azure Basics", "Cloud Security", "Enterprise Modern Work"],
-  },
 
   // 10. DIGITALENT KOMINFO
   {
@@ -422,6 +433,19 @@ export const CERTIFICATES_DATA: CertificateItem[] = [
     documentUrl:
       "/sertifikat-pelatihan/Digitalent Programming Fundamental - Nasional.pdf",
     skills: ["Algorithmic Thinking", "Data Structures", "Clean Code Standards"],
+  },
+  {
+    id: "digitalent-project-management-google",
+    title: "Digitalent: Fundamental Project Management - Google (Nasional)",
+    issuer: "Kominfo RI x Google",
+    category: "Project Management",
+    group: "digitalent",
+    groupLabel: "Digitalent Kominfo",
+    image:
+      "/sertifikat-pelatihan/thumbnails/Digitalent Fundamental Project Management - DEX - Google - Nasional.png",
+    documentUrl:
+      "/sertifikat-pelatihan/Digitalent Fundamental Project Management - DEX - Google - Nasional.pdf",
+    skills: ["Project Management", "Project Planning", "Risk & Stakeholder Management"],
   },
 
   // 11. UMNU KEBUMEN
