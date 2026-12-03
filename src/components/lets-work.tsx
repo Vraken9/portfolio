@@ -21,7 +21,7 @@ export function LetsWorkTogether() {
 
   const emailAddress = PERSONAL_INFO.email || "akhyarmualif422006@gmail.com";
   const whatsappUrl = `https://wa.me/6289530123608?text=${encodeURIComponent(
-    "Halo Akhyar, saya tertarik berdiskusi mengenai proyek / kolaborasi bersama Anda. Bisa kita jadwalkan diskusi lebih lanjut?"
+    "Hi Akhyar, I'm interested in discussing a project or collaboration with you. Could we schedule a further discussion?"
   )}`;
 
   const handleClick = (e: React.MouseEvent) => {
@@ -106,7 +106,7 @@ export function LetsWorkTogether() {
                 transitionDelay: "240ms",
               }}
             >
-              Tertarik berdiskusi proyek, sistem AI Agent, atau kolaborasi kemitraan? Pilih saluran komunikasi tercepat:
+              Interested in discussing a project, AI Agent systems, or partnership opportunities? Choose your fastest communication channel:
             </p>
           </div>
 
@@ -137,7 +137,7 @@ export function LetsWorkTogether() {
               className="w-full sm:w-auto flex-1 cursor-pointer group relative flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-white hover:bg-zinc-50 text-zinc-900 border border-zinc-200/90 font-medium text-sm transition-all duration-300 shadow-xs hover:shadow-md hover:scale-[1.02]"
             >
               <Mail className="w-4 h-4 text-zinc-600" />
-              <span>Kirim Email</span>
+              <span>Send Email</span>
               <ArrowUpRight className="w-4 h-4 text-zinc-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
           </div>
@@ -191,7 +191,7 @@ export function LetsWorkTogether() {
               className="cursor-pointer inline-flex items-center gap-1.5 text-xs text-zinc-400 hover:text-zinc-700 transition-colors"
             >
               <RotateCcw className="w-3 h-3" />
-              <span>Reset Interaksi</span>
+              <span>Reset Interaction</span>
             </button>
           </div>
         </div>
@@ -310,14 +310,14 @@ export function LetsWorkTogether() {
             type="button"
             onClick={handleCopyEmail}
             className="cursor-pointer group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/70 hover:bg-white border border-black/[0.08] hover:border-black/20 text-xs text-zinc-700 transition-all shadow-2xs"
-            title="Klik untuk menyalin email"
+            title="Click to copy email"
           >
             <Mail className="w-3.5 h-3.5 text-zinc-400 group-hover:text-zinc-800" />
             <span className="font-mono tracking-wider">{emailAddress}</span>
             {copied ? (
               <span className="inline-flex items-center gap-1 text-[11px] text-emerald-600 font-medium">
                 <Check className="w-3 h-3" />
-                <span>Tersalin!</span>
+                <span>Copied!</span>
               </span>
             ) : (
               <Copy className="w-3 h-3 text-zinc-400 opacity-60 group-hover:opacity-100 transition-opacity" />

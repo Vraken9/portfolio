@@ -21,22 +21,22 @@ const defaultExperiences: ExperienceItem[] = [
     id: "exp-1",
     role: "AI Agent Builder & Full-Stack Developer",
     company: "Technopreneur Project Hub",
-    period: "2024 - Sekarang",
+    period: "2024 - Present",
     location: "Kebumen, ID",
     description:
-      "Merancang dan mengimplementasikan aplikasi cerdas berbantuan AI Agent, termasuk sistem RAG (Retrieval-Augmented Generation), LLM workflows, dan antarmuka interaktif responsif.",
+      "Designing and implementing intelligent applications powered by AI Agents, including RAG (Retrieval-Augmented Generation) systems, LLM workflows, and responsive interactive interfaces.",
     skills: ["AI Agents", "Next.js", "TypeScript", "RAG", "Tailwind CSS"],
     image: "/gambar-web-nusa-bali/1.png",
     featured: true,
   },
   {
     id: "exp-2",
-    role: "Mahasiswa Teknik Informatika",
+    role: "Informatics Engineering Student",
     company: "Universitas Ma'arif Nahdlatul Ulama Kebumen",
-    period: "2022 - Sekarang",
+    period: "2022 - Present",
     location: "Kebumen, ID",
     description:
-      "Aktif menyelesaikan kurikulum akademik semester 5, memimpin riset project kolaboratif, serta mengeksekusi 45+ sertifikasi dan final project teknologi internasional.",
+      "Actively completing the 5th-semester academic curriculum, leading collaborative research projects, and executing 45+ international technology certifications and final projects.",
     skills: ["Software Engineering", "Algorithms", "System Architecture", "Cloud Fundamentals"],
     image: "/profile.jpeg",
   },
@@ -47,7 +47,7 @@ const defaultExperiences: ExperienceItem[] = [
     period: "2023 - 2024",
     location: "Remote",
     description:
-      "Membangun platform reservasi kos terintegrasi (Kos.id) dan sistem multi-vendor agritech (FloraMart) dengan manajemen inventaris real-time dan checkout aman.",
+      "Built an integrated boarding house reservation platform (Kos.id) and a multi-vendor agritech marketplace (FloraMart) featuring real-time inventory management and secure checkout.",
     skills: ["React", "State Management", "REST APIs", "UI/UX Architecture"],
     image: "/gambar-web-kos.id/1.png",
   },
@@ -62,8 +62,8 @@ interface ImpactExperienceProps {
 
 export function ImpactExperience({
   experiences = defaultExperiences,
-  title = "Pengalaman & Rekam Jejak",
-  subtitle = "Perjalanan membangun produk digital dan eksplorasi intensif AI Agents",
+  title = "Experience & Track Record",
+  subtitle = "Journey in building digital products and intensive exploration of AI Agents",
   className = "",
 }: ImpactExperienceProps) {
   const [hoveredExp, setHoveredExp] = useState<ExperienceItem | null>(null);

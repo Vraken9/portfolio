@@ -11,14 +11,14 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Akhyar Mualif | AI Agent Builder & Technopreneur",
   description:
-    "Portfolio Akhyar Mualif - Mahasiswa Teknik Informatika Universitas Ma'arif Nahdlatul Ulama Kebumen. AI Agent Builder, Full-Stack Developer, dan Continuous Learner dengan 45+ Sertifikasi.",
+    "Akhyar Mualif's Portfolio - Informatics Engineering student at Universitas Ma'arif Nahdlatul Ulama Kebumen. AI Agent Builder, Full-Stack Developer, and Continuous Learner with 45+ Credentials.",
   keywords: [
     "Akhyar Mualif",
     "Akhyar",
     "AI Agent Builder",
     "Technopreneur",
     "Universitas Ma'arif Nahdlatul Ulama Kebumen",
-    "Teknik Informatika",
+    "Informatics Engineering",
     "Full-Stack Developer",
     "RAG AI",
     "Portfolio Next.js",
@@ -40,7 +40,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="id"
+      lang="en"
       className={`${plusJakartaSans.variable} light scroll-smooth`}
       style={{ colorScheme: "light" }}
       suppressHydrationWarning

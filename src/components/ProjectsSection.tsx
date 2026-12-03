@@ -231,7 +231,7 @@ export default function ProjectsSection() {
                 particleCount={16}
                 particleColor="bg-zinc-800"
                 data-cursor-expand
-                className="group relative inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full border border-zinc-900 bg-white text-zinc-950 font-mono text-xs sm:text-sm font-semibold tracking-wider hover:bg-zinc-950 hover:text-white transition-all duration-300 shadow-md hover:shadow-xl active:scale-95 backdrop-blur-md cursor-pointer"
+                className="group relative inline-flex items-center gap-2.5 px-8 py-3.5 rounded-none border border-zinc-900 bg-white text-zinc-950 font-mono text-xs sm:text-sm font-semibold tracking-wider hover:bg-zinc-950 hover:text-white transition-all duration-300 shadow-md hover:shadow-xl active:scale-95 backdrop-blur-md cursor-pointer"
               >
                 <span>[explore all projects on /projects]</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />

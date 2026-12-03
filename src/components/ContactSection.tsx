@@ -27,7 +27,7 @@ export function ContactSection() {
   };
 
   const whatsappMessage = encodeURIComponent(
-    "Halo Akhyar, saya tertarik berdiskusi mengenai proyek / kolaborasi bersama Anda. Bisa kita jadwalkan diskusi lebih lanjut?"
+    "Hi Akhyar, I'm interested in discussing a project or collaboration with you. Could we schedule a further discussion?"
   );
 
   return (
@@ -61,7 +61,7 @@ export function ContactSection() {
             Let&apos;s Connect &amp; Collaborate.
           </h2>
           <p className="mt-3 text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
-            Tertarik berdiskusi mengenai proyek perangkat lunak, sistem AI Agent, atau peluang kolaborasi kemitraan? Hubungi saya langsung melalui WhatsApp atau Email.
+            Interested in discussing a software project, AI Agent systems, or partnership opportunities? Reach out directly via WhatsApp or Email.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export function ContactSection() {
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700 bg-emerald-50/80 px-2.5 py-1 rounded-full border border-emerald-200/60">
                   <Clock className="w-3 h-3" />
-                  <span>Respon Cepat</span>
+                  <span>Fast Response</span>
                 </span>
               </div>
 
@@ -88,7 +88,7 @@ export function ContactSection() {
                 {whatsappDisplay}
               </h3>
               <p className="text-xs text-zinc-500 leading-relaxed">
-                Kirim pesan langsung untuk respon instan via WhatsApp.
+                Send a direct message for an instant response via WhatsApp.
               </p>
             </div>
 
@@ -125,25 +125,25 @@ export function ContactSection() {
                 {emailAddress}
               </h3>
               <p className="text-xs text-zinc-500 leading-relaxed">
-                Untuk pertanyaan formal, dokumen penawaran, atau proposal proyek.
+                For formal inquiries, offer documents, or project proposals.
               </p>
             </div>
 
             <div className="mt-6 pt-4 border-t border-zinc-100 flex items-center gap-2">
               <a
-                href={`mailto:${emailAddress}?subject=Kolaborasi%20Proyek%20-%20Akhyar%20Mualif`}
+                href={`mailto:${emailAddress}?subject=Project%20Collaboration%20-%20Akhyar%20Mualif`}
                 className="flex-1 cursor-pointer inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-zinc-950 hover:bg-zinc-800 text-white font-semibold text-sm transition-all duration-200 shadow-sm"
               >
                 <Mail className="w-4 h-4" />
-                <span>Kirim Email</span>
+                <span>Send Email</span>
               </a>
 
               <button
                 type="button"
                 onClick={handleCopyEmail}
                 className="cursor-pointer p-3 rounded-full bg-zinc-100 hover:bg-zinc-200 text-zinc-700 transition-colors border border-zinc-200/80"
-                title="Salin Email"
-                aria-label="Salin alamat email"
+                title="Copy Email"
+                aria-label="Copy email address"
               >
                 {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Copy className="w-4 h-4" />}
               </button>
@@ -157,7 +157,7 @@ export function ContactSection() {
           
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-zinc-200 text-xs font-medium text-zinc-700 shadow-2xs">
             <MapPin className="w-3.5 h-3.5 text-indigo-500" />
-            <span>Kebumen, Jawa Tengah, Indonesia</span>
+            <span>Kebumen, Central Java, Indonesia</span>
           </div>
 
           <a

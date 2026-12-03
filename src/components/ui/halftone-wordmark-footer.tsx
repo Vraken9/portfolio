@@ -258,7 +258,7 @@ export function HalftoneWordmarkFooter({
               {PERSONAL_INFO.fullName}
             </h3>
             <p className="mt-2 text-sm text-zinc-600 max-w-md leading-relaxed">
-              Mahasiswa Teknik Informatika UMNU Kebumen yang berfokus membangun produk digital berbasis AI Agent & Full-Stack Web.
+              Informatics Engineering student at UMNU Kebumen focused on building digital products powered by AI Agents &amp; Full-Stack Web.
             </p>
             <div className="mt-4 flex items-center gap-3">
               <a
@@ -291,25 +291,25 @@ export function HalftoneWordmarkFooter({
             </div>
           </div>
 
-          {/* Column 2: Navigasi Cepat */}
+          {/* Column 2: Quick Navigation */}
           <div>
             <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-zinc-500 mb-3">
-              Navigasi
+              Navigation
             </h4>
             <ul className="space-y-2 text-sm text-zinc-600">
               <li>
                 <a href="#hero" className="hover:text-zinc-950 transition-colors">
-                  Beranda
+                  Home
                 </a>
               </li>
               <li>
                 <a href="#tentang" className="hover:text-zinc-950 transition-colors">
-                  Tentang Saya
+                  About Me
                 </a>
               </li>
               <li>
                 <a href="#projects" className="hover:text-zinc-950 transition-colors">
-                  Proyek Web & AI
+                  Web &amp; AI Projects
                 </a>
               </li>
               <li>
@@ -319,25 +319,25 @@ export function HalftoneWordmarkFooter({
               </li>
               <li>
                 <a href="#contact" className="hover:text-zinc-950 transition-colors">
-                  Kontak & Kemitraan
+                  Contact &amp; Partnerships
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Column 3: Akademik & Lokasi */}
+          {/* Column 3: Campus & Location */}
           <div>
             <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-zinc-500 mb-3">
-              Informasi Kampus
+              Campus Information
             </h4>
             <p className="text-sm text-zinc-800 font-semibold">
               Universitas Ma&apos;arif Nahdlatul Ulama (UMNU) Kebumen
             </p>
             <p className="text-xs text-zinc-500 mt-0.5">
-              Teknik Informatika • Semester 5
+              Informatics Engineering • 5th Semester
             </p>
             <p className="text-xs text-zinc-500 mt-1">
-              Kebumen, Jawa Tengah, Indonesia
+              Kebumen, Central Java, Indonesia
             </p>
 
             {/* Back to top button */}
@@ -346,7 +346,7 @@ export function HalftoneWordmarkFooter({
               className="mt-5 inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-zinc-200 text-xs font-semibold text-zinc-700 hover:text-zinc-950 hover:border-zinc-400 transition-all shadow-xs"
             >
               <ArrowUp className="w-3.5 h-3.5" />
-              <span>Kembali ke Atas</span>
+              <span>Back to Top</span>
             </button>
           </div>
 
@@ -363,16 +363,16 @@ export function HalftoneWordmarkFooter({
             onMouseLeave={handleMouseLeave}
             onClick={handleClick}
             className="w-full h-[260px] sm:h-[300px] lg:h-[320px] select-none block"
-            title="Klik untuk efek shockwave!"
+            title="Click for shockwave effect!"
           />
           <p className="text-[11px] font-mono text-zinc-400 uppercase tracking-widest mt-1">
-            Gerakkan kursor untuk menggeser halftone • Klik untuk shockwave
+            Move cursor to shift halftone • Click for shockwave
           </p>
         </div>
 
         {/* Bottom copyright row */}
         <div className="pt-8 border-t border-zinc-200 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-500 gap-2">
-          <p>© 2026 Akhyar Mualif. Hak Cipta Dilindungi.</p>
+          <p>© 2026 Akhyar Mualif. All Rights Reserved.</p>
           <p className="flex items-center gap-1">
             Built with Next.js, 21st.dev components & AI Pair Programming
           </p>
